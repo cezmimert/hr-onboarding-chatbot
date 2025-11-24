@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Environment variables
+.env
+token.json
+credentials.json
+
+# ChromaDB
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Node modules
+node_modules/
+
+# Test and debug files
+test_*.py
+check_*.py
+
+# Unnecessary documentation files
+ARCHITECTURE.md
+CHROMADB_DETAILED.md
+CHROMADB_STORAGE_EXPLAINED.md
+RAG_IMPLEMENTATION_EXPLAINED.md
+RAG_SORUNLAR_VE_COZUMLER.md
+SCALABILITY_EXPLAINED.md
+UPGRADE_GUIDE.md
+
+# Setup scripts (optional)
+setup_new_python.ps1
+
+
+
